@@ -1,0 +1,4904 @@
+{
+  "meta": {
+    "titulo": "Mapa de dependencias de granjas - Minecraft Java",
+    "version_juego": "26.4 (Deep Freeze)",
+    "fecha": "2026-12-22",
+    "idioma": "es",
+    "alcance": "Granjas e hitos principales; no incluye cada variante de diseño ni cantidades de materiales, que dependen del diseño elegido.",
+    "como_leer": {
+      "requiere.todo": "obligatorio, todos",
+      "requiere.alguno_de": "de cada grupo alcanza con uno",
+      "requiere.recomendado": "mejora o facilita, no bloquea",
+      "desbloquea": "calculado desde todo y alguno_de",
+      "nivel_dependencia": "profundidad en el árbol (0 = raíz)",
+      "dificultad": "1 a 5, estimación subjetiva",
+      "prioridad": "esencial | alta | media | baja, criterio orientativo",
+      "confianza": "estable | verificar (mecánica nueva o sin confirmar)"
+    },
+    "avisos": [
+      "Las dependencias son de progresión práctica: varias granjas se pueden hacer antes con más trabajo manual.",
+      "Los dupers son bugs: funcionan en vanilla pero muchos servidores los bloquean.",
+      "Probar cada diseño de tutorial en un mundo de prueba de la misma versión."
+    ]
+  },
+  "etapas": [
+    {
+      "id": 0,
+      "nombre": "Arranque"
+    },
+    {
+      "id": 1,
+      "nombre": "Overworld temprano"
+    },
+    {
+      "id": 2,
+      "nombre": "Aldeanos y automatización"
+    },
+    {
+      "id": 3,
+      "nombre": "Nether"
+    },
+    {
+      "id": 4,
+      "nombre": "End"
+    },
+    {
+      "id": 5,
+      "nombre": "Late game / industrial"
+    }
+  ],
+  "categorias": [
+    "aldeanos",
+    "animales",
+    "bloques",
+    "bonemeal",
+    "cultivos",
+    "duper",
+    "industrial",
+    "madera",
+    "mobs",
+    "procesado",
+    "progreso",
+    "raids",
+    "recursos",
+    "redstone",
+    "utilidad",
+    "xp"
+  ],
+  "nodos": [
+    {
+      "id": "inicio",
+      "nombre": "Arranque del mundo",
+      "tipo": "hito",
+      "categoria": "progreso",
+      "etapa": 0,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Madera",
+        "Piedra",
+        "Comida",
+        "Semillas"
+      ],
+      "como_funciona": "Primer día: herramientas de piedra, cama y refugio.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 0,
+      "desbloquea": [
+        "alamo_hongo",
+        "arbol_manual",
+        "botella_ominosa",
+        "cacao",
+        "cactus",
+        "conduit",
+        "coral",
+        "cultivos",
+        "hierro_inicial",
+        "hongos",
+        "pesca",
+        "phantom",
+        "sculk",
+        "sniffer",
+        "tortuga"
+      ]
+    },
+    {
+      "id": "hierro_inicial",
+      "nombre": "Hierro minado a mano",
+      "tipo": "hito",
+      "categoria": "progreso",
+      "etapa": 0,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Hierro",
+        "Balde",
+        "Tijeras",
+        "Tolva"
+      ],
+      "como_funciona": "Minar hierro para el primer balde, tolvas y tijeras.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": [
+        "agua_lava",
+        "aldeanos_capturados",
+        "almacen",
+        "name_tag",
+        "nieve",
+        "redstone_basica",
+        "slime",
+        "super_horno"
+      ]
+    },
+    {
+      "id": "agua_lava",
+      "nombre": "Baldes de agua y lava",
+      "tipo": "hito",
+      "categoria": "progreso",
+      "etapa": 0,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "hierro_inicial"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Balde"
+      ],
+      "produce": [
+        "Agua infinita",
+        "Lava"
+      ],
+      "como_funciona": "Fuente de agua 2x2 y baldes de lava.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 2,
+      "desbloquea": [
+        "acceso_nether",
+        "barro_arcilla",
+        "basalto",
+        "calamares",
+        "concreto",
+        "dripstone_lava",
+        "drowned",
+        "generador_cobble",
+        "granja_hierro",
+        "kelp",
+        "mob_general",
+        "pollo_auto",
+        "sniffer",
+        "spawner_arana",
+        "spawner_esqueleto",
+        "spawner_zombie"
+      ]
+    },
+    {
+      "id": "cacao",
+      "nombre": "Cacao",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Cacao (jungla)",
+        "Troncos de jungla"
+      ],
+      "produce": [
+        "Granos de cacao"
+      ],
+      "como_funciona": "Pared de troncos; cosecha con agua.",
+      "advertencias": [],
+      "buscar_tutorial": "cocoa farm",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": []
+    },
+    {
+      "id": "cactus",
+      "nombre": "Cactus",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Cactus",
+        "Arena"
+      ],
+      "produce": [
+        "Cactus",
+        "Tinte verde",
+        "XP (en horno)"
+      ],
+      "como_funciona": "Un bloque al lado lo rompe solo.",
+      "advertencias": [],
+      "buscar_tutorial": "cactus farm",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": [
+        "composta"
+      ]
+    },
+    {
+      "id": "cultivos",
+      "nombre": "Cultivos (trigo, zanahoria, papa, remolacha)",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "agua_lava"
+        ]
+      },
+      "materiales_clave": [
+        "Agua",
+        "Semillas"
+      ],
+      "produce": [
+        "Trigo",
+        "Zanahoria",
+        "Papa",
+        "Remolacha",
+        "Semillas"
+      ],
+      "como_funciona": "Tierra arada hidratada; cosecha manual o por agua.",
+      "advertencias": [],
+      "buscar_tutorial": "minecraft java crop farm",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": [
+        "animales",
+        "composta",
+        "criadero_aldeanos",
+        "melon_calabaza",
+        "trading_hall"
+      ]
+    },
+    {
+      "id": "arbol_manual",
+      "nombre": "Granja de árboles manual",
+      "tipo": "granja",
+      "categoria": "madera",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Troncos",
+        "Brotes",
+        "Manzanas",
+        "Palos",
+        "Carbón vegetal"
+      ],
+      "como_funciona": "Plantar y talar.",
+      "advertencias": [],
+      "buscar_tutorial": "tree farm early game",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": [
+        "super_horno",
+        "trading_hall"
+      ]
+    },
+    {
+      "id": "hongos",
+      "nombre": "Hongos",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Champiñones"
+      ],
+      "como_funciona": "Sala de propagación. Desde 26.4 se pueden colocar sobre cualquier bloque sólido sin importar la luz.",
+      "advertencias": [
+        "La propagación sigue teniendo sus propias reglas: revisar el diseño"
+      ],
+      "buscar_tutorial": "mushroom farm",
+      "confianza": "verificar",
+      "nivel_dependencia": 1,
+      "desbloquea": []
+    },
+    {
+      "id": "pesca",
+      "nombre": "Pesca AFK",
+      "tipo": "granja",
+      "categoria": "animales",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Caña",
+        "Bloque de nota"
+      ],
+      "produce": [
+        "Pescado",
+        "Basura"
+      ],
+      "como_funciona": "AFK solo da pescado y basura; el tesoro requiere aguas abiertas pescando a mano.",
+      "advertencias": [],
+      "buscar_tutorial": "afk fish farm",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": []
+    },
+    {
+      "id": "alamo_hongo",
+      "nombre": "Álamo y shelf mushrooms (26.3)",
+      "tipo": "granja",
+      "categoria": "madera",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Brotes de álamo (poplar)",
+        "Shelf mushroom",
+        "Bonemeal"
+      ],
+      "produce": [
+        "Madera de álamo",
+        "Shelf mushroom"
+      ],
+      "como_funciona": "Plantar álamos; bonemeal agranda el hongo y al romperlo da dos.",
+      "advertencias": [],
+      "buscar_tutorial": "shelf mushroom farm 26.3",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": []
+    },
+    {
+      "id": "animales",
+      "nombre": "Corral de animales",
+      "tipo": "granja",
+      "categoria": "animales",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "cultivos"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Vallas",
+        "Comida de cría"
+      ],
+      "produce": [
+        "Cuero",
+        "Carne",
+        "Lana",
+        "Plumas",
+        "Huevos",
+        "Cuero de conejo"
+      ],
+      "como_funciona": "Criar vacas, cerdos, ovejas, gallinas y conejos.",
+      "advertencias": [],
+      "buscar_tutorial": "minecraft animal pen",
+      "confianza": "estable",
+      "nivel_dependencia": 2,
+      "desbloquea": [
+        "lana_auto",
+        "pollo_auto"
+      ]
+    },
+    {
+      "id": "name_tag",
+      "nombre": "Etiquetas (name tag)",
+      "tipo": "hito",
+      "categoria": "utilidad",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "hierro_inicial"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Papel",
+        "1 pepita de metal"
+      ],
+      "produce": [
+        "Name tag"
+      ],
+      "como_funciona": "Desde 26.1 se craftean con papel y una pepita. Sirven para que un mob no desaparezca.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 2,
+      "desbloquea": []
+    },
+    {
+      "id": "nieve",
+      "nombre": "Golem de nieve",
+      "tipo": "granja",
+      "categoria": "bloques",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "hierro_inicial"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "melon_calabaza"
+        ]
+      },
+      "materiales_clave": [
+        "2 bloques de nieve",
+        "Calabaza tallada"
+      ],
+      "produce": [
+        "Bolas de nieve",
+        "Nieve"
+      ],
+      "como_funciona": "Golem encerrado deja capa de nieve.",
+      "advertencias": [],
+      "buscar_tutorial": "snow farm",
+      "confianza": "estable",
+      "nivel_dependencia": 2,
+      "desbloquea": []
+    },
+    {
+      "id": "redstone_basica",
+      "nombre": "Redstone, observadores y pistones",
+      "tipo": "hito",
+      "categoria": "redstone",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "hierro_inicial"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Redstone",
+        "Hierro",
+        "Madera",
+        "Cobblestone"
+      ],
+      "produce": [
+        "Pistones",
+        "Repetidores",
+        "Tolvas"
+      ],
+      "como_funciona": "Componentes para automatizar. El cuarzo (observadores, comparadores) requiere Nether.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 2,
+      "desbloquea": [
+        "almacen",
+        "amatista",
+        "arbol_tnt",
+        "armadillo",
+        "azufre",
+        "bambu",
+        "barro_arcilla",
+        "bruja",
+        "cana",
+        "chorus",
+        "chunk_loader",
+        "cohetes",
+        "composta",
+        "concreto",
+        "creeper",
+        "cultivos_aldeano",
+        "duper_alfombra",
+        "duper_gravedad",
+        "duper_rieles",
+        "duper_tnt",
+        "ghast",
+        "granja_hierro",
+        "guardianes",
+        "hoglin",
+        "hongos_nether",
+        "kelp",
+        "lana_auto",
+        "magma_cube",
+        "melon_calabaza",
+        "miel",
+        "musgo",
+        "oro_nether",
+        "oro_portal",
+        "piglin_barter",
+        "pollo_auto",
+        "raid",
+        "resina",
+        "shulker",
+        "super_horno",
+        "wither_skeleton"
+      ]
+    },
+    {
+      "id": "bambu",
+      "nombre": "Bambú",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Brote de bambú",
+        "Pistones"
+      ],
+      "produce": [
+        "Bambú",
+        "Palos",
+        "Combustible",
+        "Andamios"
+      ],
+      "como_funciona": "Igual que la caña. Base de combustible y de palos para intercambio.",
+      "advertencias": [],
+      "buscar_tutorial": "bamboo farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "composta",
+        "super_horno",
+        "trading_hall"
+      ]
+    },
+    {
+      "id": "cana",
+      "nombre": "Caña de azúcar",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "agua_lava"
+        ]
+      },
+      "materiales_clave": [
+        "Caña",
+        "Pistones",
+        "Observadores o reloj"
+      ],
+      "produce": [
+        "Caña de azúcar",
+        "Papel",
+        "Azúcar"
+      ],
+      "como_funciona": "Pistones rompen la caña al crecer.",
+      "advertencias": [],
+      "buscar_tutorial": "sugar cane farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "cohetes",
+        "composta",
+        "trading_hall"
+      ]
+    },
+    {
+      "id": "composta",
+      "nombre": "Compostador (harina de hueso)",
+      "tipo": "granja",
+      "categoria": "bonemeal",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [
+          [
+            "bambu",
+            "cana",
+            "cactus",
+            "kelp",
+            "melon_calabaza",
+            "cultivos"
+          ]
+        ],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Compostadores",
+        "Tolvas"
+      ],
+      "produce": [
+        "Harina de hueso"
+      ],
+      "como_funciona": "Excedente vegetal -> composta.",
+      "advertencias": [],
+      "buscar_tutorial": "automatic composter bonemeal",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "arbol_tnt",
+        "coral",
+        "hongos_nether",
+        "musgo"
+      ]
+    },
+    {
+      "id": "generador_cobble",
+      "nombre": "Generador de piedra/cobble",
+      "tipo": "granja",
+      "categoria": "bloques",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Cobblestone",
+        "Piedra"
+      ],
+      "como_funciona": "Agua + lava. Con TNT o beacon escala mucho.",
+      "advertencias": [],
+      "buscar_tutorial": "cobblestone generator",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "spawner_arana",
+      "nombre": "Granja de spawner de araña",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Spawner (araña o araña de cueva)"
+      ],
+      "produce": [
+        "Hilo",
+        "Ojo de araña",
+        "XP"
+      ],
+      "como_funciona": "Las arañas trepan: usar ductos con trampillas o bloques que no escalen.",
+      "advertencias": [],
+      "buscar_tutorial": "spider spawner farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "spawner_esqueleto",
+      "nombre": "Granja de spawner de esqueleto",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Spawner encontrado"
+      ],
+      "produce": [
+        "Huesos",
+        "Flechas",
+        "Arcos",
+        "XP"
+      ],
+      "como_funciona": "Misma lógica que la de zombie.",
+      "advertencias": [],
+      "buscar_tutorial": "skeleton spawner farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "coral",
+        "musgo",
+        "sculk"
+      ]
+    },
+    {
+      "id": "spawner_zombie",
+      "nombre": "Granja de spawner de zombie",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Spawner encontrado",
+        "Antorchas"
+      ],
+      "produce": [
+        "Carne podrida",
+        "XP",
+        "Hierro/zanahoria/papa (raro)"
+      ],
+      "como_funciona": "Canal de agua desde la dungeon hasta zona de golpeo.",
+      "advertencias": [],
+      "buscar_tutorial": "zombie spawner xp farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "frostbite",
+        "sculk"
+      ]
+    },
+    {
+      "id": "kelp",
+      "nombre": "Kelp + bloques de alga",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "redstone_basica",
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Kelp",
+        "Pistones",
+        "Ahumador/horno"
+      ],
+      "produce": [
+        "Kelp",
+        "Bloques de alga seca (combustible)"
+      ],
+      "como_funciona": "Columna de agua cosechada con pistones.",
+      "advertencias": [],
+      "buscar_tutorial": "kelp farm fuel",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "composta",
+        "super_horno"
+      ]
+    },
+    {
+      "id": "melon_calabaza",
+      "nombre": "Melón y calabaza",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "redstone_basica",
+          "cultivos"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "acceso_nether"
+        ]
+      },
+      "materiales_clave": [
+        "Semillas",
+        "Pistones",
+        "Observadores"
+      ],
+      "produce": [
+        "Melón",
+        "Calabaza"
+      ],
+      "como_funciona": "Observador detecta el fruto y el pistón lo rompe. La calabaza se vende a granjeros.",
+      "advertencias": [],
+      "buscar_tutorial": "pumpkin melon farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "composta",
+        "trading_hall"
+      ]
+    },
+    {
+      "id": "pollo_auto",
+      "nombre": "Pollo cocido automático",
+      "tipo": "granja",
+      "categoria": "animales",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "animales",
+          "redstone_basica",
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Dispenser",
+        "Tolvas",
+        "Lava",
+        "Losa"
+      ],
+      "produce": [
+        "Pollo cocido",
+        "Plumas"
+      ],
+      "como_funciona": "Los huevos se disparan, los pollos crecen y mueren con lava.",
+      "advertencias": [],
+      "buscar_tutorial": "automatic cooked chicken farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "mob_general",
+      "nombre": "Torre/granja de mobs oscura",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 1,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "redstone_basica"
+        ]
+      },
+      "materiales_clave": [
+        "Muchos bloques",
+        "Agua"
+      ],
+      "produce": [
+        "Pólvora",
+        "Huesos",
+        "Hilo",
+        "Flechas",
+        "Carne podrida"
+      ],
+      "como_funciona": "Plataformas oscuras en altura sobre un océano para concentrar spawns.",
+      "advertencias": [],
+      "buscar_tutorial": "general mob farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "cohetes",
+        "coral",
+        "frostbite",
+        "musgo",
+        "sculk"
+      ]
+    },
+    {
+      "id": "conduit",
+      "nombre": "Conduit (canalizador)",
+      "tipo": "hito",
+      "categoria": "utilidad",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "drowned"
+        ]
+      },
+      "materiales_clave": [
+        "Corazón del mar (tesoro enterrado, no renovable)",
+        "8 caparazones de nautilo",
+        "Prismarina para el marco"
+      ],
+      "produce": [
+        "Respiración y minado bajo el agua"
+      ],
+      "como_funciona": "Muy útil para trabajar en monumentos oceánicos.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": []
+    },
+    {
+      "id": "tortuga",
+      "nombre": "Escamas de tortuga",
+      "tipo": "granja",
+      "categoria": "animales",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Tortugas",
+        "Pasto marino"
+      ],
+      "produce": [
+        "Scute de tortuga"
+      ],
+      "como_funciona": "Las crías sueltan scute al crecer.",
+      "advertencias": [],
+      "buscar_tutorial": "turtle scute farm",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": []
+    },
+    {
+      "id": "phantom",
+      "nombre": "Membranas de phantom",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Membrana de phantom"
+      ],
+      "como_funciona": "Sin dormir varios días y matarlos; alternativa: regalos de gatos.",
+      "advertencias": [],
+      "buscar_tutorial": "phantom membrane farm",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": []
+    },
+    {
+      "id": "aldeanos_capturados",
+      "nombre": "Conseguir los primeros aldeanos",
+      "tipo": "hito",
+      "categoria": "aldeanos",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "hierro_inicial"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Aldea + botes/vagonetas, o 2 aldeanos zombie + poción de debilidad + manzana dorada"
+      ],
+      "produce": [
+        "Aldeanos"
+      ],
+      "como_funciona": "Transportarlos desde una aldea o curar aldeanos zombie.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 2,
+      "desbloquea": [
+        "criadero_aldeanos",
+        "cultivos_aldeano",
+        "granja_hierro",
+        "raid"
+      ]
+    },
+    {
+      "id": "slime",
+      "nombre": "Granja de slime",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "hierro_inicial"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Chunk de slime o pantano",
+        "Golem de hierro",
+        "Imanes de spawn"
+      ],
+      "produce": [
+        "Bola de slime"
+      ],
+      "como_funciona": "Excavar plataformas en chunk de slime bajo Y=40, o usar pantano.",
+      "advertencias": [
+        "Spawn-proofear cuevas alrededor mejora muchísimo"
+      ],
+      "buscar_tutorial": "slime farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 2,
+      "desbloquea": []
+    },
+    {
+      "id": "acceso_nether",
+      "nombre": "Acceso al Nether",
+      "tipo": "hito",
+      "categoria": "progreso",
+      "etapa": 2,
+      "dimension": "nether",
+      "dificultad": 2,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Obsidiana",
+        "Mechero"
+      ],
+      "produce": [
+        "Cuarzo",
+        "Glowstone",
+        "Arena de almas",
+        "Vara de blaze",
+        "Oro"
+      ],
+      "como_funciona": "Portal y primera exploración.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "acceso_end",
+        "basalto",
+        "blaze",
+        "chunk_loader",
+        "descuentos_zombie",
+        "ghast",
+        "hoglin",
+        "hongos_nether",
+        "lana_auto",
+        "magma_cube",
+        "miel",
+        "oro_nether",
+        "oro_portal",
+        "piglin_barter",
+        "pociones",
+        "techo_nether",
+        "verruga",
+        "wither_boss",
+        "wither_skeleton"
+      ]
+    },
+    {
+      "id": "amatista",
+      "nombre": "Amatista",
+      "tipo": "granja",
+      "categoria": "recursos",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Geoda con budding amethyst"
+      ],
+      "produce": [
+        "Fragmentos de amatista"
+      ],
+      "como_funciona": "Pistones/máquina voladora sobre la geoda.",
+      "advertencias": [
+        "El budding amethyst no se puede mover"
+      ],
+      "buscar_tutorial": "amethyst farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "barro_arcilla",
+      "nombre": "Barro a arcilla",
+      "tipo": "granja",
+      "categoria": "bloques",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "agua_lava",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Tierra",
+        "Botella de agua",
+        "Dripstone"
+      ],
+      "produce": [
+        "Arcilla",
+        "Terracota",
+        "Ladrillos"
+      ],
+      "como_funciona": "El dripstone bajo el barro lo seca a arcilla.",
+      "advertencias": [],
+      "buscar_tutorial": "clay farm mud",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "calamares",
+      "nombre": "Calamares y glow squid",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Tinta",
+        "Tinta brillante"
+      ],
+      "como_funciona": "Plataforma de spawn acuático (río u océano; glow squid en oscuridad).",
+      "advertencias": [],
+      "buscar_tutorial": "squid glow squid farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "criadero_aldeanos",
+      "nombre": "Criadero de aldeanos",
+      "tipo": "granja",
+      "categoria": "aldeanos",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "aldeanos_capturados",
+          "cultivos"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Camas",
+        "Aldeano granjero",
+        "Compostador"
+      ],
+      "produce": [
+        "Aldeanos"
+      ],
+      "como_funciona": "Con camas libres y comida se reproducen; las crías caen a una zona de recolección.",
+      "advertencias": [],
+      "buscar_tutorial": "villager breeder java",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "granja_hierro",
+        "raid",
+        "trading_hall"
+      ]
+    },
+    {
+      "id": "cultivos_aldeano",
+      "nombre": "Cultivos automáticos con aldeano",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "aldeanos_capturados",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "cultivos",
+          "criadero_aldeanos"
+        ]
+      },
+      "materiales_clave": [
+        "Aldeano granjero",
+        "Vagoneta con tolva"
+      ],
+      "produce": [
+        "Trigo",
+        "Zanahoria",
+        "Papa",
+        "Remolacha",
+        "Pan"
+      ],
+      "como_funciona": "El granjero cosecha y el sistema intercepta lo que lanza.",
+      "advertencias": [],
+      "buscar_tutorial": "villager crop farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "armadillo",
+      "nombre": "Escamas de armadillo",
+      "tipo": "granja",
+      "categoria": "animales",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Armadillos",
+        "Dispenser con cepillo"
+      ],
+      "produce": [
+        "Scute de armadillo",
+        "Armadura de lobo"
+      ],
+      "como_funciona": "Sueltan escamas solas o con cepillo.",
+      "advertencias": [],
+      "buscar_tutorial": "armadillo scute farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "creeper",
+      "nombre": "Granja de creepers",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "mob_general"
+        ]
+      },
+      "materiales_clave": [
+        "Trampillas",
+        "Gato o filtro de arañas"
+      ],
+      "produce": [
+        "Pólvora",
+        "Discos (si los mata un esqueleto)"
+      ],
+      "como_funciona": "Filtra creepers por altura de techo. Alimenta cohetes y TNT.",
+      "advertencias": [],
+      "buscar_tutorial": "creeper farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "cohetes"
+      ]
+    },
+    {
+      "id": "drowned",
+      "nombre": "Granja de drowned (cobre y tridente)",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "spawner_zombie"
+        ]
+      },
+      "materiales_clave": [
+        "Spawner de zombie sumergido, o plataforma en río"
+      ],
+      "produce": [
+        "Cobre",
+        "Carne podrida",
+        "Caparazón de nautilo",
+        "Tridente (raro, spawn natural)"
+      ],
+      "como_funciona": "Zombie bajo el agua se convierte en drowned.",
+      "advertencias": [
+        "Los convertidos desde zombie no traen tridente"
+      ],
+      "buscar_tutorial": "drowned copper farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "granja_hierro",
+      "nombre": "Granja de hierro",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "redstone_basica",
+          "agua_lava"
+        ],
+        "alguno_de": [
+          [
+            "criadero_aldeanos",
+            "aldeanos_capturados"
+          ]
+        ],
+        "recomendado": [
+          "name_tag"
+        ]
+      },
+      "materiales_clave": [
+        "3 aldeanos",
+        "3 camas",
+        "1 zombie",
+        "Lava",
+        "Tolvas"
+      ],
+      "produce": [
+        "Hierro",
+        "Amapolas"
+      ],
+      "como_funciona": "Aldeanos asustados por el zombie invocan golems que caen en lava.",
+      "advertencias": [
+        "El zombie necesita nombre o ítem para no desaparecer",
+        "separar de otras aldeas",
+        "Lo normal es sacar los 3 aldeanos de un criadero; transportarlos a mano también sirve"
+      ],
+      "buscar_tutorial": "iron farm java 26",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "dripstone_lava",
+      "nombre": "Lava con dripstone",
+      "tipo": "granja",
+      "categoria": "recursos",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 1,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Dripstone puntiagudo",
+        "Calderos"
+      ],
+      "produce": [
+        "Lava (combustible)"
+      ],
+      "como_funciona": "Goteo de lava sobre calderos.",
+      "advertencias": [],
+      "buscar_tutorial": "dripstone lava farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "super_horno"
+      ]
+    },
+    {
+      "id": "super_horno",
+      "nombre": "Super fundidor",
+      "tipo": "granja",
+      "categoria": "procesado",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "redstone_basica",
+          "hierro_inicial"
+        ],
+        "alguno_de": [
+          [
+            "bambu",
+            "kelp",
+            "dripstone_lava",
+            "arbol_manual"
+          ]
+        ],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Hornos",
+        "Tolvas"
+      ],
+      "produce": [
+        "Lingotes",
+        "Piedra lisa",
+        "Vidrio",
+        "Comida"
+      ],
+      "como_funciona": "Reparte ítems y combustible entre varios hornos.",
+      "advertencias": [],
+      "buscar_tutorial": "super smelter",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "coral",
+      "nombre": "Coral y pepinos de mar",
+      "tipo": "granja",
+      "categoria": "bloques",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [
+          [
+            "composta",
+            "spawner_esqueleto",
+            "mob_general"
+          ]
+        ],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Océano cálido",
+        "Bonemeal"
+      ],
+      "produce": [
+        "Coral",
+        "Pepino de mar"
+      ],
+      "como_funciona": "Bonemeal bajo el agua en océano cálido.",
+      "advertencias": [],
+      "buscar_tutorial": "coral sea pickle farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "frostbite",
+      "nombre": "Granja de frostbite (bolas de hielo)",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [],
+        "alguno_de": [
+          [
+            "spawner_zombie",
+            "mob_general"
+          ]
+        ],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Polvo de nieve",
+        "Armadura de cuero"
+      ],
+      "produce": [
+        "Bola de hielo",
+        "Carne podrida",
+        "Poción/flechas de congelación"
+      ],
+      "como_funciona": "Zombie 30 s en powder snow se convierte en frostbite (26.4).",
+      "advertencias": [
+        "Mecánica nueva (26.4): probar el diseño antes de invertir"
+      ],
+      "buscar_tutorial": "frostbite ice ball farm 26.4",
+      "confianza": "verificar",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "lana_auto",
+      "nombre": "Lana automática",
+      "tipo": "granja",
+      "categoria": "animales",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "animales",
+          "redstone_basica",
+          "acceso_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Ovejas",
+        "Dispensers con tijeras",
+        "Observadores"
+      ],
+      "produce": [
+        "Lana"
+      ],
+      "como_funciona": "Dispensers esquilan cuando la oveja come pasto.",
+      "advertencias": [
+        "Observadores y comparadores necesitan cuarzo del Nether"
+      ],
+      "buscar_tutorial": "automatic wool farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "miel",
+      "nombre": "Miel y panales",
+      "tipo": "granja",
+      "categoria": "animales",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "redstone_basica",
+          "acceso_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Colmena/nido",
+        "Flores",
+        "Fogata",
+        "Dispensers"
+      ],
+      "produce": [
+        "Panal",
+        "Miel",
+        "Bloque de miel"
+      ],
+      "como_funciona": "Comparador detecta colmena llena; dispenser saca miel o panal.",
+      "advertencias": [
+        "Observadores y comparadores necesitan cuarzo del Nether"
+      ],
+      "buscar_tutorial": "honey farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "musgo",
+      "nombre": "Musgo (bonemeal y piedra)",
+      "tipo": "granja",
+      "categoria": "bonemeal",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [
+          [
+            "composta",
+            "spawner_esqueleto",
+            "mob_general"
+          ]
+        ],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Bloque de musgo (lush cave o wandering trader)",
+        "Dispenser"
+      ],
+      "produce": [
+        "Musgo",
+        "Harina de hueso neta",
+        "Azaleas"
+      ],
+      "como_funciona": "Bonemeal expande el musgo; se cosecha y composta.",
+      "advertencias": [],
+      "buscar_tutorial": "moss bonemeal farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "trading_hall",
+      "nombre": "Sala de comercio",
+      "tipo": "granja",
+      "categoria": "aldeanos",
+      "etapa": 2,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "criadero_aldeanos"
+        ],
+        "alguno_de": [
+          [
+            "cana",
+            "cultivos",
+            "melon_calabaza",
+            "arbol_manual",
+            "bambu"
+          ]
+        ],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Bloques de trabajo",
+        "Celdas"
+      ],
+      "produce": [
+        "Esmeraldas",
+        "Libros encantados (Mending)",
+        "Herramientas y armadura de diamante",
+        "Cuarzo",
+        "Perlas de ender",
+        "Botellas de XP"
+      ],
+      "como_funciona": "Vender papel/palos/calabazas, comprar libros y equipo. Rerrolear rompiendo el atril.",
+      "advertencias": [
+        "Desde 26.1 las ofertas siguen secuencias ligadas a la seed y el bibliotecario ya no vende name tags"
+      ],
+      "buscar_tutorial": "villager trading hall java 26",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": [
+        "descuentos_zombie"
+      ]
+    },
+    {
+      "id": "botella_ominosa",
+      "nombre": "Botellas ominosas",
+      "tipo": "granja",
+      "categoria": "raids",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Puesto de pillagers (capitán)",
+        "o trial chambers"
+      ],
+      "produce": [
+        "Ominous bottle"
+      ],
+      "como_funciona": "Matar capitanes que reaparecen en el puesto.",
+      "advertencias": [],
+      "buscar_tutorial": "ominous bottle farm",
+      "confianza": "estable",
+      "nivel_dependencia": 1,
+      "desbloquea": [
+        "raid"
+      ]
+    },
+    {
+      "id": "azufre",
+      "nombre": "Azufre (26.2)",
+      "tipo": "granja",
+      "categoria": "bloques",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Sulfur caves",
+        "Bloque de azufre"
+      ],
+      "produce": [
+        "Sulfur spikes",
+        "Azufre"
+      ],
+      "como_funciona": "Los spikes pueden crecer bajo un bloque de azufre.",
+      "advertencias": [
+        "No confirmé que sea renovable a escala: verificar antes de construir"
+      ],
+      "buscar_tutorial": "sulfur spike farm 26.2",
+      "confianza": "verificar",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "concreto",
+      "nombre": "Convertidor de concreto",
+      "tipo": "granja",
+      "categoria": "procesado",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "redstone_basica",
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "duper_gravedad"
+        ]
+      },
+      "materiales_clave": [
+        "Polvo de concreto",
+        "Agua"
+      ],
+      "produce": [
+        "Concreto"
+      ],
+      "como_funciona": "Colocar y romper polvo junto a agua.",
+      "advertencias": [],
+      "buscar_tutorial": "concrete converter",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "duper_tnt",
+      "nombre": "Duper de TNT",
+      "tipo": "granja",
+      "categoria": "duper",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "slime",
+          "miel",
+          "piglin_barter"
+        ]
+      },
+      "materiales_clave": [
+        "Slime y miel",
+        "Riel detector o coral"
+      ],
+      "produce": [
+        "TNT encendida (no ítems)"
+      ],
+      "como_funciona": "Base de tree farms grandes, world eaters y tunnel bores.",
+      "advertencias": [
+        "Bug de vanilla",
+        "bloqueado en muchos servidores"
+      ],
+      "buscar_tutorial": "tnt duper java 26",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "arbol_tnt",
+        "tunnel_bore"
+      ]
+    },
+    {
+      "id": "duper_alfombra",
+      "nombre": "Duper de alfombras",
+      "tipo": "granja",
+      "categoria": "duper",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "slime"
+        ]
+      },
+      "materiales_clave": [
+        "Pistón pegajoso",
+        "Slime",
+        "Coral muerto"
+      ],
+      "produce": [
+        "Alfombras (combustible)"
+      ],
+      "como_funciona": "Explota un bug de actualización con pistones.",
+      "advertencias": [
+        "Bug de vanilla",
+        "Paper/Spigot suelen bloquearlo"
+      ],
+      "buscar_tutorial": "carpet duper java",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "duper_rieles",
+      "nombre": "Duper de rieles",
+      "tipo": "granja",
+      "categoria": "duper",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "slime"
+        ]
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Rieles (todos los tipos)"
+      ],
+      "como_funciona": "Mismo principio que el de alfombras.",
+      "advertencias": [
+        "Bug de vanilla",
+        "Paper/Spigot suelen bloquearlo"
+      ],
+      "buscar_tutorial": "rail duper java",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "bruja",
+      "nombre": "Granja de brujas",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 4,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Cabaña de bruja"
+      ],
+      "produce": [
+        "Redstone",
+        "Glowstone",
+        "Azúcar",
+        "Pólvora",
+        "Palos",
+        "Botellas"
+      ],
+      "como_funciona": "Plataformas dentro del bounding box de la cabaña.",
+      "advertencias": [
+        "Requiere spawn-proof amplio"
+      ],
+      "buscar_tutorial": "witch farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": [
+        "cohetes"
+      ]
+    },
+    {
+      "id": "resina",
+      "nombre": "Granja de resina",
+      "tipo": "granja",
+      "categoria": "recursos",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Pale Garden",
+        "Creaking heart (Toque de seda)"
+      ],
+      "produce": [
+        "Resina"
+      ],
+      "como_funciona": "Golpear al creaking genera resina en los troncos cercanos al corazón.",
+      "advertencias": [],
+      "buscar_tutorial": "resin farm creaking",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "almacen",
+      "nombre": "Sistema de almacenamiento",
+      "tipo": "hito",
+      "categoria": "utilidad",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "redstone_basica",
+          "hierro_inicial"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "granja_hierro",
+          "shulker_box",
+          "acceso_nether"
+        ]
+      },
+      "materiales_clave": [
+        "Tolvas",
+        "Comparadores",
+        "Cofres",
+        "o copper golems"
+      ],
+      "produce": [
+        "Clasificación automática"
+      ],
+      "como_funciona": "Clasificadores para no desbordar las granjas.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "sniffer",
+      "nombre": "Sniffer: torchflower y pitcher",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "inicio",
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Huevo de sniffer (arqueología en océano cálido)"
+      ],
+      "produce": [
+        "Semillas de torchflower",
+        "Pitcher pod"
+      ],
+      "como_funciona": "Criar sniffers y juntar lo que desentierran.",
+      "advertencias": [],
+      "buscar_tutorial": "sniffer farm",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "acceso_end",
+      "nombre": "Acceso al End y dragón",
+      "tipo": "hito",
+      "categoria": "progreso",
+      "etapa": 3,
+      "dimension": "end",
+      "dificultad": 3,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "acceso_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "blaze",
+          "trading_hall",
+          "piglin_barter",
+          "pociones"
+        ]
+      },
+      "materiales_clave": [
+        "Ojos de ender (polvo de blaze + perlas)"
+      ],
+      "produce": [
+        "Aliento de dragón",
+        "XP"
+      ],
+      "como_funciona": "Encontrar fortaleza y matar al dragón.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": [
+        "chorus",
+        "duper_gravedad",
+        "elytra",
+        "enderman",
+        "shulker_box"
+      ]
+    },
+    {
+      "id": "chunk_loader",
+      "nombre": "Chunk loader",
+      "tipo": "hito",
+      "categoria": "utilidad",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Chunks cargados"
+      ],
+      "como_funciona": "Portales con ítems/mobs o perlas estasis para mantener granjas activas.",
+      "advertencias": [
+        "Desde 26.3 los mobs persistentes pausan su deambular sin jugadores cerca: probar cada granja"
+      ],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "basalto",
+      "nombre": "Generador de basalto",
+      "tipo": "granja",
+      "categoria": "bloques",
+      "etapa": 3,
+      "dimension": "nether",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "agua_lava"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Lava",
+        "Soul soil",
+        "Hielo azul"
+      ],
+      "produce": [
+        "Basalto"
+      ],
+      "como_funciona": "Lava sobre soul soil junto a hielo azul.",
+      "advertencias": [],
+      "buscar_tutorial": "basalt generator",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "blaze",
+      "nombre": "Granja de blaze",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 3,
+      "dimension": "nether",
+      "dificultad": 3,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "acceso_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Spawner de blaze en fortaleza"
+      ],
+      "produce": [
+        "Varas de blaze",
+        "XP"
+      ],
+      "como_funciona": "Cerrar el spawner y juntarlos para golpear.",
+      "advertencias": [],
+      "buscar_tutorial": "blaze farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "hoglin",
+      "nombre": "Granja de hoglin",
+      "tipo": "granja",
+      "categoria": "animales",
+      "etapa": 3,
+      "dimension": "nether",
+      "dificultad": 3,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Bosque carmesí",
+        "Hongos carmesí"
+      ],
+      "produce": [
+        "Chuleta",
+        "Cuero"
+      ],
+      "como_funciona": "Criar y matar a las crías adultas automáticamente; o spawn natural.",
+      "advertencias": [
+        "Desde 26.2 son hostiles y no aparecen en Pacífico"
+      ],
+      "buscar_tutorial": "hoglin farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "oro_portal",
+      "nombre": "Granja de oro en Overworld (portales)",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Mucha obsidiana"
+      ],
+      "produce": [
+        "Pepitas de oro",
+        "Carne podrida"
+      ],
+      "como_funciona": "Marcos de portal generan zombified piglins. Alternativa sin techo del Nether.",
+      "advertencias": [],
+      "buscar_tutorial": "portal based gold farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "pociones",
+      "nombre": "Pociones y manzanas doradas",
+      "tipo": "hito",
+      "categoria": "utilidad",
+      "etapa": 3,
+      "dimension": "nether",
+      "dificultad": 2,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "acceso_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "blaze"
+        ]
+      },
+      "materiales_clave": [
+        "Soporte de pociones",
+        "Verruga del Nether"
+      ],
+      "produce": [
+        "Pociones"
+      ],
+      "como_funciona": "Elaboración básica.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "techo_nether",
+      "nombre": "Subir al techo del Nether",
+      "tipo": "hito",
+      "categoria": "progreso",
+      "etapa": 3,
+      "dimension": "nether",
+      "dificultad": 3,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "acceso_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Perlas de ender o escaleras/enredaderas"
+      ],
+      "produce": [
+        "Espacio sin spawns indeseados"
+      ],
+      "como_funciona": "Atravesar la bedrock.",
+      "advertencias": [
+        "En algunos servidores está prohibido"
+      ],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": [
+        "oro_nether"
+      ]
+    },
+    {
+      "id": "verruga",
+      "nombre": "Verruga del Nether",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 3,
+      "dimension": "nether",
+      "dificultad": 1,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "acceso_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Arena de almas"
+      ],
+      "produce": [
+        "Verruga del Nether"
+      ],
+      "como_funciona": "Crece en cualquier dimensión sobre arena de almas.",
+      "advertencias": [],
+      "buscar_tutorial": "nether wart farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "sculk",
+      "nombre": "XP con sculk",
+      "tipo": "granja",
+      "categoria": "xp",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "inicio"
+        ],
+        "alguno_de": [
+          [
+            "mob_general",
+            "spawner_zombie",
+            "spawner_esqueleto"
+          ]
+        ],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Sculk catalyst (ancient city, Toque de seda)"
+      ],
+      "produce": [
+        "Sculk",
+        "XP almacenada"
+      ],
+      "como_funciona": "Mobs muertos cerca del catalizador convierten XP en sculk.",
+      "advertencias": [],
+      "buscar_tutorial": "sculk xp storage",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "hongos_nether",
+      "nombre": "Árboles del Nether",
+      "tipo": "granja",
+      "categoria": "madera",
+      "etapa": 3,
+      "dimension": "nether",
+      "dificultad": 3,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "composta",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Nylium",
+        "Hongos",
+        "Bonemeal"
+      ],
+      "produce": [
+        "Tallos",
+        "Shroomlight",
+        "Bloques de verruga"
+      ],
+      "como_funciona": "Bonemeal + pistones o hacha.",
+      "advertencias": [],
+      "buscar_tutorial": "nether tree farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "descuentos_zombie",
+      "nombre": "Curado para descuentos",
+      "tipo": "granja",
+      "categoria": "aldeanos",
+      "etapa": 3,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "trading_hall",
+          "acceso_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Zombie",
+        "Poción de debilidad arrojadiza",
+        "Manzanas doradas"
+      ],
+      "produce": [
+        "Precios reducidos"
+      ],
+      "como_funciona": "Zombificar y curar aldeanos (en dificultad Difícil no mueren).",
+      "advertencias": [],
+      "buscar_tutorial": "villager discount zombie curing",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": []
+    },
+    {
+      "id": "magma_cube",
+      "nombre": "Granja de magma cubes",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 4,
+      "dimension": "nether",
+      "dificultad": 4,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Basalt delta",
+        "Golem de hierro"
+      ],
+      "produce": [
+        "Crema de magma"
+      ],
+      "como_funciona": "Spawn en plataformas y atracción con golem.",
+      "advertencias": [],
+      "buscar_tutorial": "magma cube farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": [
+        "froglight"
+      ]
+    },
+    {
+      "id": "arbol_tnt",
+      "nombre": "Granja de árboles automática",
+      "tipo": "granja",
+      "categoria": "madera",
+      "etapa": 4,
+      "dimension": "overworld",
+      "dificultad": 4,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "redstone_basica",
+          "duper_tnt",
+          "composta"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "shulker_box",
+          "musgo"
+        ]
+      },
+      "materiales_clave": [
+        "Máquinas voladoras",
+        "Dispensers de bonemeal"
+      ],
+      "produce": [
+        "Troncos",
+        "Brotes",
+        "Manzanas",
+        "Palos"
+      ],
+      "como_funciona": "Bonemeal hace crecer, TNT/pistones cosechan.",
+      "advertencias": [],
+      "buscar_tutorial": "automatic tree farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "piglin_barter",
+      "nombre": "Trueque con piglins",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 4,
+      "dimension": "nether",
+      "dificultad": 3,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "oro_nether",
+          "oro_portal"
+        ]
+      },
+      "materiales_clave": [
+        "Piglins atrapados",
+        "Dispensers",
+        "Lingotes de oro"
+      ],
+      "produce": [
+        "Perlas de ender",
+        "Obsidiana llorosa",
+        "Cuarzo",
+        "Arena de almas",
+        "Grava",
+        "Cuerdas",
+        "Ghast seco",
+        "Pociones de resistencia al fuego"
+      ],
+      "como_funciona": "Dispensers entregan oro, tolvas juntan el resultado.",
+      "advertencias": [],
+      "buscar_tutorial": "piglin bartering farm",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "duper_gravedad",
+      "nombre": "Duper de arena/grava/concreto en polvo",
+      "tipo": "granja",
+      "categoria": "duper",
+      "etapa": 4,
+      "dimension": "end",
+      "dificultad": 3,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "acceso_end",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Portal del End"
+      ],
+      "produce": [
+        "Arena",
+        "Grava",
+        "Polvo de concreto",
+        "Vidrio"
+      ],
+      "como_funciona": "Bloques con gravedad se duplican al cruzar el portal del End.",
+      "advertencias": [
+        "Bug de vanilla",
+        "puede cambiar en cualquier versión"
+      ],
+      "buscar_tutorial": "gravity block duper java",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": []
+    },
+    {
+      "id": "elytra",
+      "nombre": "Elytra",
+      "tipo": "hito",
+      "categoria": "utilidad",
+      "etapa": 4,
+      "dimension": "end",
+      "dificultad": 3,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "acceso_end"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Elytra",
+        "Cabeza de dragón"
+      ],
+      "como_funciona": "Explorar End cities con barco.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": [
+        "cohetes"
+      ]
+    },
+    {
+      "id": "chorus",
+      "nombre": "Fruta chorus",
+      "tipo": "granja",
+      "categoria": "cultivos",
+      "etapa": 4,
+      "dimension": "end",
+      "dificultad": 2,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "acceso_end",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Flor chorus",
+        "End stone"
+      ],
+      "produce": [
+        "Chorus fruit",
+        "Bloques purpur",
+        "End rods"
+      ],
+      "como_funciona": "Romper la base derrumba la planta.",
+      "advertencias": [],
+      "buscar_tutorial": "chorus fruit farm",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": []
+    },
+    {
+      "id": "enderman",
+      "nombre": "Granja de endermen",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 4,
+      "dimension": "end",
+      "dificultad": 3,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "acceso_end"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "name_tag"
+        ]
+      },
+      "materiales_clave": [
+        "Endermite o plataforma sobre el vacío"
+      ],
+      "produce": [
+        "Perlas de ender",
+        "XP"
+      ],
+      "como_funciona": "El endermite atrae endermen que caen.",
+      "advertencias": [
+        "26.3 impide que teletransporten sobre bedrock: usar diseño actual"
+      ],
+      "buscar_tutorial": "enderman xp farm java 26",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": []
+    },
+    {
+      "id": "froglight",
+      "nombre": "Granja de froglights",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 4,
+      "dimension": "nether",
+      "dificultad": 4,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "magma_cube"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "slime"
+        ]
+      },
+      "materiales_clave": [
+        "Ranas (templada, cálida, fría)",
+        "Magma cubes pequeños"
+      ],
+      "produce": [
+        "Froglight ocre, perlado y verde"
+      ],
+      "como_funciona": "La rana come magma cubes pequeños; la variante define el color.",
+      "advertencias": [],
+      "buscar_tutorial": "froglight farm",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": []
+    },
+    {
+      "id": "oro_nether",
+      "nombre": "Granja de oro (zombified piglin)",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 4,
+      "dimension": "nether",
+      "dificultad": 4,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "redstone_basica",
+          "techo_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "shulker_box",
+          "name_tag"
+        ]
+      },
+      "materiales_clave": [
+        "Plataformas de magma",
+        "Huevos de tortuga o mob atractor",
+        "Acceso al techo"
+      ],
+      "produce": [
+        "Pepitas de oro",
+        "Carne podrida",
+        "XP"
+      ],
+      "como_funciona": "En el techo del Nether, plataformas que atraen piglins zombificados a una caída.",
+      "advertencias": [],
+      "buscar_tutorial": "gold farm nether roof",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": []
+    },
+    {
+      "id": "shulker_box",
+      "nombre": "Primeras shulker boxes",
+      "tipo": "hito",
+      "categoria": "utilidad",
+      "etapa": 4,
+      "dimension": "end",
+      "dificultad": 2,
+      "prioridad": "esencial",
+      "requiere": {
+        "todo": [
+          "acceso_end"
+        ],
+        "alguno_de": [],
+        "recomendado": []
+      },
+      "materiales_clave": [],
+      "produce": [
+        "Shulker box"
+      ],
+      "como_funciona": "Matar shulkers en End cities.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": [
+        "shulker"
+      ]
+    },
+    {
+      "id": "cohetes",
+      "nombre": "Fábrica de cohetes",
+      "tipo": "granja",
+      "categoria": "procesado",
+      "etapa": 4,
+      "dimension": "overworld",
+      "dificultad": 2,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "elytra",
+          "cana",
+          "redstone_basica"
+        ],
+        "alguno_de": [
+          [
+            "creeper",
+            "mob_general",
+            "bruja"
+          ]
+        ],
+        "recomendado": []
+      },
+      "materiales_clave": [
+        "Crafter"
+      ],
+      "produce": [
+        "Cohetes"
+      ],
+      "como_funciona": "Crafters arman cohetes con papel y pólvora.",
+      "advertencias": [],
+      "buscar_tutorial": "auto crafter rocket factory",
+      "confianza": "estable",
+      "nivel_dependencia": 6,
+      "desbloquea": []
+    },
+    {
+      "id": "shulker",
+      "nombre": "Granja de shulkers",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 4,
+      "dimension": "end",
+      "dificultad": 4,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "shulker_box",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "name_tag"
+        ]
+      },
+      "materiales_clave": [
+        "1 shulker vivo en bote",
+        "Portal"
+      ],
+      "produce": [
+        "Caparazón de shulker"
+      ],
+      "como_funciona": "Una bala de shulker que golpea a otro shulker puede duplicarlo.",
+      "advertencias": [],
+      "buscar_tutorial": "shulker farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 6,
+      "desbloquea": []
+    },
+    {
+      "id": "guardianes",
+      "nombre": "Granja de guardianes",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 5,
+      "dimension": "overworld",
+      "dificultad": 5,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "shulker_box",
+          "beacon",
+          "conduit"
+        ]
+      },
+      "materiales_clave": [
+        "Monumento oceánico",
+        "Mucha arena/esponjas para drenar",
+        "Portal o ruta de ítems"
+      ],
+      "produce": [
+        "Prismarina",
+        "Cristales de prismarina",
+        "Pescado",
+        "XP"
+      ],
+      "como_funciona": "Drenar el área de spawn y canalizar guardianes a una cámara.",
+      "advertencias": [
+        "Matar los 3 elder guardians evita la fatiga minera"
+      ],
+      "buscar_tutorial": "guardian farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "raid",
+      "nombre": "Granja de raids",
+      "tipo": "granja",
+      "categoria": "raids",
+      "etapa": 5,
+      "dimension": "overworld",
+      "dificultad": 5,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "botella_ominosa",
+          "redstone_basica"
+        ],
+        "alguno_de": [
+          [
+            "criadero_aldeanos",
+            "aldeanos_capturados"
+          ]
+        ],
+        "recomendado": [
+          "shulker_box"
+        ]
+      },
+      "materiales_clave": [
+        "Aldeanos",
+        "Gran spawn-proofing o diseño sobre océano"
+      ],
+      "produce": [
+        "Esmeraldas",
+        "Tótems",
+        "Redstone",
+        "Glowstone",
+        "Pólvora",
+        "Equipo encantado"
+      ],
+      "como_funciona": "Beber botella en zona de aldea dispara la oleada.",
+      "advertencias": [
+        "Desde 1.21 no es 100% AFK como antes: hay que suministrar botellas"
+      ],
+      "buscar_tutorial": "raid farm java 26",
+      "confianza": "estable",
+      "nivel_dependencia": 3,
+      "desbloquea": []
+    },
+    {
+      "id": "ghast",
+      "nombre": "Granja de ghast",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 5,
+      "dimension": "nether",
+      "dificultad": 5,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "techo_nether",
+          "shulker_box"
+        ]
+      },
+      "materiales_clave": [
+        "Soul sand valley o basalt delta"
+      ],
+      "produce": [
+        "Lágrimas de ghast",
+        "Pólvora"
+      ],
+      "como_funciona": "Plataformas que atraen/transportan ghasts por portales.",
+      "advertencias": [],
+      "buscar_tutorial": "ghast farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "wither_skeleton",
+      "nombre": "Granja de wither skeleton",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 5,
+      "dimension": "nether",
+      "dificultad": 5,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "acceso_nether",
+          "redstone_basica"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "shulker_box",
+          "elytra"
+        ]
+      },
+      "materiales_clave": [
+        "Fortaleza",
+        "Gran spawn-proofing",
+        "Wither roses (según diseño)"
+      ],
+      "produce": [
+        "Cráneo de wither",
+        "Carbón",
+        "Huesos"
+      ],
+      "como_funciona": "Spawns solo dentro de la fortaleza; espada con Botín III.",
+      "advertencias": [],
+      "buscar_tutorial": "wither skeleton farm java",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "wither_boss",
+      "nombre": "Invocar Wither (estrella)",
+      "tipo": "hito",
+      "categoria": "progreso",
+      "etapa": 5,
+      "dimension": "nether",
+      "dificultad": 4,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "acceso_nether"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "wither_skeleton"
+        ]
+      },
+      "materiales_clave": [
+        "3 cráneos",
+        "4 arena de almas"
+      ],
+      "produce": [
+        "Estrella del Nether"
+      ],
+      "como_funciona": "Pelea contenida bajo bedrock. Los cráneos también se juntan a mano.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": [
+        "beacon",
+        "wither_rose"
+      ]
+    },
+    {
+      "id": "tunnel_bore",
+      "nombre": "Tunnel bore / world eater",
+      "tipo": "granja",
+      "categoria": "industrial",
+      "etapa": 5,
+      "dimension": "overworld",
+      "dificultad": 5,
+      "prioridad": "media",
+      "requiere": {
+        "todo": [
+          "duper_tnt"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "elytra",
+          "beacon",
+          "shulker_box"
+        ]
+      },
+      "materiales_clave": [
+        "Slime",
+        "Miel",
+        "Observadores",
+        "Obsidiana"
+      ],
+      "produce": [
+        "Piedra",
+        "Deepslate",
+        "Minerales",
+        "Perímetros"
+      ],
+      "como_funciona": "Máquinas voladoras que excavan solas.",
+      "advertencias": [
+        "Hacer backup antes"
+      ],
+      "buscar_tutorial": "world eater java",
+      "confianza": "estable",
+      "nivel_dependencia": 4,
+      "desbloquea": []
+    },
+    {
+      "id": "beacon",
+      "nombre": "Faro (beacon)",
+      "tipo": "hito",
+      "categoria": "utilidad",
+      "etapa": 5,
+      "dimension": "overworld",
+      "dificultad": 3,
+      "prioridad": "alta",
+      "requiere": {
+        "todo": [
+          "wither_boss"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "granja_hierro",
+          "oro_nether",
+          "trading_hall"
+        ]
+      },
+      "materiales_clave": [
+        "Vidrio",
+        "Obsidiana",
+        "Bloques de minerales"
+      ],
+      "produce": [
+        "Prisa II"
+      ],
+      "como_funciona": "Pirámide de bloques; fundamental para perímetros.",
+      "advertencias": [],
+      "buscar_tutorial": "",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": []
+    },
+    {
+      "id": "wither_rose",
+      "nombre": "Granja de wither roses",
+      "tipo": "granja",
+      "categoria": "mobs",
+      "etapa": 5,
+      "dimension": "end",
+      "dificultad": 4,
+      "prioridad": "baja",
+      "requiere": {
+        "todo": [
+          "wither_boss"
+        ],
+        "alguno_de": [],
+        "recomendado": [
+          "acceso_end"
+        ]
+      },
+      "materiales_clave": [
+        "Wither contenido",
+        "Mobs como víctimas"
+      ],
+      "produce": [
+        "Rosa del Wither"
+      ],
+      "como_funciona": "Los mobs que mata el Wither dejan rosas.",
+      "advertencias": [],
+      "buscar_tutorial": "wither rose farm",
+      "confianza": "estable",
+      "nivel_dependencia": 5,
+      "desbloquea": []
+    }
+  ],
+  "aristas": [
+    {
+      "desde": "inicio",
+      "hacia": "hierro_inicial",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "hierro_inicial",
+      "hacia": "agua_lava",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "hierro_inicial",
+      "hacia": "redstone_basica",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "hierro_inicial",
+      "hacia": "name_tag",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "cultivos",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "cultivos",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "cultivos",
+      "hacia": "animales",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "animales",
+      "hacia": "pollo_auto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "pollo_auto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "pollo_auto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "animales",
+      "hacia": "lana_auto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "lana_auto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "lana_auto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "cana",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "cana",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "bambu",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "cactus",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "kelp",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "kelp",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "melon_calabaza",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "cultivos",
+      "hacia": "melon_calabaza",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "melon_calabaza",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "hongos",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "cacao",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "generador_cobble",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "arbol_manual",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "composta",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "bambu",
+      "hacia": "composta",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "cana",
+      "hacia": "composta",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "cactus",
+      "hacia": "composta",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "kelp",
+      "hacia": "composta",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "melon_calabaza",
+      "hacia": "composta",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "cultivos",
+      "hacia": "composta",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "musgo",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "composta",
+      "hacia": "musgo",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "spawner_esqueleto",
+      "hacia": "musgo",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "mob_general",
+      "hacia": "musgo",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "miel",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "miel",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "hierro_inicial",
+      "hacia": "nieve",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "melon_calabaza",
+      "hacia": "nieve",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "pesca",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "calamares",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "spawner_zombie",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "spawner_esqueleto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "spawner_arana",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "mob_general",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "mob_general",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "creeper",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "mob_general",
+      "hacia": "creeper",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "hierro_inicial",
+      "hacia": "slime",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "bruja",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "drowned",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "spawner_zombie",
+      "hacia": "drowned",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "spawner_zombie",
+      "hacia": "frostbite",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "mob_general",
+      "hacia": "frostbite",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "inicio",
+      "hacia": "phantom",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "guardianes",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "shulker_box",
+      "hacia": "guardianes",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "beacon",
+      "hacia": "guardianes",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "conduit",
+      "hacia": "guardianes",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "conduit",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "drowned",
+      "hacia": "conduit",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "hierro_inicial",
+      "hacia": "aldeanos_capturados",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "aldeanos_capturados",
+      "hacia": "criadero_aldeanos",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "cultivos",
+      "hacia": "criadero_aldeanos",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "granja_hierro",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "granja_hierro",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "criadero_aldeanos",
+      "hacia": "granja_hierro",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "aldeanos_capturados",
+      "hacia": "granja_hierro",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "name_tag",
+      "hacia": "granja_hierro",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "aldeanos_capturados",
+      "hacia": "cultivos_aldeano",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "cultivos_aldeano",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "cultivos",
+      "hacia": "cultivos_aldeano",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "criadero_aldeanos",
+      "hacia": "cultivos_aldeano",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "criadero_aldeanos",
+      "hacia": "trading_hall",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "cana",
+      "hacia": "trading_hall",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "cultivos",
+      "hacia": "trading_hall",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "melon_calabaza",
+      "hacia": "trading_hall",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "arbol_manual",
+      "hacia": "trading_hall",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "bambu",
+      "hacia": "trading_hall",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "trading_hall",
+      "hacia": "descuentos_zombie",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "descuentos_zombie",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "acceso_nether",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "pociones",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "blaze",
+      "hacia": "pociones",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "verruga",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "blaze",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "wither_skeleton",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "wither_skeleton",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "shulker_box",
+      "hacia": "wither_skeleton",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "elytra",
+      "hacia": "wither_skeleton",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "oro_nether",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "oro_nether",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "techo_nether",
+      "hacia": "oro_nether",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "shulker_box",
+      "hacia": "oro_nether",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "name_tag",
+      "hacia": "oro_nether",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "oro_portal",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "oro_portal",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "techo_nether",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "piglin_barter",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "piglin_barter",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "oro_nether",
+      "hacia": "piglin_barter",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "oro_portal",
+      "hacia": "piglin_barter",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "hoglin",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "hoglin",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "hongos_nether",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "composta",
+      "hacia": "hongos_nether",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "hongos_nether",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "ghast",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "ghast",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "techo_nether",
+      "hacia": "ghast",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "shulker_box",
+      "hacia": "ghast",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "magma_cube",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "magma_cube",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "magma_cube",
+      "hacia": "froglight",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "slime",
+      "hacia": "froglight",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "basalto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "basalto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "wither_boss",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "wither_skeleton",
+      "hacia": "wither_boss",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "wither_boss",
+      "hacia": "beacon",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "granja_hierro",
+      "hacia": "beacon",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "oro_nether",
+      "hacia": "beacon",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "trading_hall",
+      "hacia": "beacon",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "wither_boss",
+      "hacia": "wither_rose",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_end",
+      "hacia": "wither_rose",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "botella_ominosa",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "botella_ominosa",
+      "hacia": "raid",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "raid",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "criadero_aldeanos",
+      "hacia": "raid",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "aldeanos_capturados",
+      "hacia": "raid",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "shulker_box",
+      "hacia": "raid",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "acceso_end",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "blaze",
+      "hacia": "acceso_end",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "trading_hall",
+      "hacia": "acceso_end",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "piglin_barter",
+      "hacia": "acceso_end",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "pociones",
+      "hacia": "acceso_end",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_end",
+      "hacia": "elytra",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "acceso_end",
+      "hacia": "shulker_box",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "shulker_box",
+      "hacia": "shulker",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "shulker",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "name_tag",
+      "hacia": "shulker",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_end",
+      "hacia": "enderman",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "name_tag",
+      "hacia": "enderman",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_end",
+      "hacia": "chorus",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "chorus",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "elytra",
+      "hacia": "cohetes",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "cana",
+      "hacia": "cohetes",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "cohetes",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "creeper",
+      "hacia": "cohetes",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "mob_general",
+      "hacia": "cohetes",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "bruja",
+      "hacia": "cohetes",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "dripstone_lava",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "barro_arcilla",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "barro_arcilla",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "concreto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "concreto",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "duper_gravedad",
+      "hacia": "concreto",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "amatista",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "resina",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "sniffer",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "agua_lava",
+      "hacia": "sniffer",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "tortuga",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "armadillo",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "sculk",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "mob_general",
+      "hacia": "sculk",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "spawner_zombie",
+      "hacia": "sculk",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "spawner_esqueleto",
+      "hacia": "sculk",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "inicio",
+      "hacia": "coral",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "composta",
+      "hacia": "coral",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "spawner_esqueleto",
+      "hacia": "coral",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "mob_general",
+      "hacia": "coral",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "azufre",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "inicio",
+      "hacia": "alamo_hongo",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "duper_alfombra",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "slime",
+      "hacia": "duper_alfombra",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "duper_rieles",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "slime",
+      "hacia": "duper_rieles",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_end",
+      "hacia": "duper_gravedad",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "duper_gravedad",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "duper_tnt",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "slime",
+      "hacia": "duper_tnt",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "miel",
+      "hacia": "duper_tnt",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "piglin_barter",
+      "hacia": "duper_tnt",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "arbol_tnt",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "duper_tnt",
+      "hacia": "arbol_tnt",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "composta",
+      "hacia": "arbol_tnt",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "shulker_box",
+      "hacia": "arbol_tnt",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "musgo",
+      "hacia": "arbol_tnt",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "duper_tnt",
+      "hacia": "tunnel_bore",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "elytra",
+      "hacia": "tunnel_bore",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "beacon",
+      "hacia": "tunnel_bore",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "shulker_box",
+      "hacia": "tunnel_bore",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "chunk_loader",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "chunk_loader",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "almacen",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "hierro_inicial",
+      "hacia": "almacen",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "granja_hierro",
+      "hacia": "almacen",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "shulker_box",
+      "hacia": "almacen",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "acceso_nether",
+      "hacia": "almacen",
+      "tipo": "recomendada"
+    },
+    {
+      "desde": "redstone_basica",
+      "hacia": "super_horno",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "hierro_inicial",
+      "hacia": "super_horno",
+      "tipo": "obligatoria"
+    },
+    {
+      "desde": "bambu",
+      "hacia": "super_horno",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "kelp",
+      "hacia": "super_horno",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "dripstone_lava",
+      "hacia": "super_horno",
+      "tipo": "alternativa",
+      "grupo": 0
+    },
+    {
+      "desde": "arbol_manual",
+      "hacia": "super_horno",
+      "tipo": "alternativa",
+      "grupo": 0
+    }
+  ],
+  "indice_items": {
+    "Agua infinita": [
+      "agua_lava"
+    ],
+    "Aldeanos": [
+      "aldeanos_capturados",
+      "criadero_aldeanos"
+    ],
+    "Alfombras (combustible)": [
+      "duper_alfombra"
+    ],
+    "Aliento de dragón": [
+      "acceso_end"
+    ],
+    "Amapolas": [
+      "granja_hierro"
+    ],
+    "Andamios": [
+      "bambu"
+    ],
+    "Arcilla": [
+      "barro_arcilla"
+    ],
+    "Arcos": [
+      "spawner_esqueleto"
+    ],
+    "Arena": [
+      "duper_gravedad"
+    ],
+    "Arena de almas": [
+      "acceso_nether",
+      "piglin_barter"
+    ],
+    "Armadura de lobo": [
+      "armadillo"
+    ],
+    "Azaleas": [
+      "musgo"
+    ],
+    "Azufre": [
+      "azufre"
+    ],
+    "Azúcar": [
+      "cana",
+      "bruja"
+    ],
+    "Balde": [
+      "hierro_inicial"
+    ],
+    "Bambú": [
+      "bambu"
+    ],
+    "Basalto": [
+      "basalto"
+    ],
+    "Basura": [
+      "pesca"
+    ],
+    "Bloque de miel": [
+      "miel"
+    ],
+    "Bloques de alga seca (combustible)": [
+      "kelp"
+    ],
+    "Bloques de verruga": [
+      "hongos_nether"
+    ],
+    "Bloques purpur": [
+      "chorus"
+    ],
+    "Bola de hielo": [
+      "frostbite"
+    ],
+    "Bola de slime": [
+      "slime"
+    ],
+    "Bolas de nieve": [
+      "nieve"
+    ],
+    "Botellas": [
+      "bruja"
+    ],
+    "Botellas de XP": [
+      "trading_hall"
+    ],
+    "Brotes": [
+      "arbol_manual",
+      "arbol_tnt"
+    ],
+    "Cabeza de dragón": [
+      "elytra"
+    ],
+    "Cactus": [
+      "cactus"
+    ],
+    "Calabaza": [
+      "melon_calabaza"
+    ],
+    "Caparazón de nautilo": [
+      "drowned"
+    ],
+    "Caparazón de shulker": [
+      "shulker"
+    ],
+    "Carbón": [
+      "wither_skeleton"
+    ],
+    "Carbón vegetal": [
+      "arbol_manual"
+    ],
+    "Carne": [
+      "animales"
+    ],
+    "Carne podrida": [
+      "spawner_zombie",
+      "mob_general",
+      "drowned",
+      "frostbite",
+      "oro_nether",
+      "oro_portal"
+    ],
+    "Caña de azúcar": [
+      "cana"
+    ],
+    "Champiñones": [
+      "hongos"
+    ],
+    "Chorus fruit": [
+      "chorus"
+    ],
+    "Chuleta": [
+      "hoglin"
+    ],
+    "Chunks cargados": [
+      "chunk_loader"
+    ],
+    "Clasificación automática": [
+      "almacen"
+    ],
+    "Cobblestone": [
+      "generador_cobble"
+    ],
+    "Cobre": [
+      "drowned"
+    ],
+    "Cohetes": [
+      "cohetes"
+    ],
+    "Combustible": [
+      "bambu"
+    ],
+    "Comida": [
+      "inicio",
+      "super_horno"
+    ],
+    "Concreto": [
+      "concreto"
+    ],
+    "Coral": [
+      "coral"
+    ],
+    "Crema de magma": [
+      "magma_cube"
+    ],
+    "Cristales de prismarina": [
+      "guardianes"
+    ],
+    "Cráneo de wither": [
+      "wither_skeleton"
+    ],
+    "Cuarzo": [
+      "trading_hall",
+      "acceso_nether",
+      "piglin_barter"
+    ],
+    "Cuerdas": [
+      "piglin_barter"
+    ],
+    "Cuero": [
+      "animales",
+      "hoglin"
+    ],
+    "Cuero de conejo": [
+      "animales"
+    ],
+    "Deepslate": [
+      "tunnel_bore"
+    ],
+    "Discos (si los mata un esqueleto)": [
+      "creeper"
+    ],
+    "Elytra": [
+      "elytra"
+    ],
+    "End rods": [
+      "chorus"
+    ],
+    "Equipo encantado": [
+      "raid"
+    ],
+    "Esmeraldas": [
+      "trading_hall",
+      "raid"
+    ],
+    "Espacio sin spawns indeseados": [
+      "techo_nether"
+    ],
+    "Estrella del Nether": [
+      "wither_boss"
+    ],
+    "Flechas": [
+      "spawner_esqueleto",
+      "mob_general"
+    ],
+    "Fragmentos de amatista": [
+      "amatista"
+    ],
+    "Froglight ocre, perlado y verde": [
+      "froglight"
+    ],
+    "Ghast seco": [
+      "piglin_barter"
+    ],
+    "Glowstone": [
+      "bruja",
+      "acceso_nether",
+      "raid"
+    ],
+    "Granos de cacao": [
+      "cacao"
+    ],
+    "Grava": [
+      "piglin_barter",
+      "duper_gravedad"
+    ],
+    "Harina de hueso": [
+      "composta"
+    ],
+    "Harina de hueso neta": [
+      "musgo"
+    ],
+    "Herramientas y armadura de diamante": [
+      "trading_hall"
+    ],
+    "Hierro": [
+      "hierro_inicial",
+      "granja_hierro"
+    ],
+    "Hierro/zanahoria/papa (raro)": [
+      "spawner_zombie"
+    ],
+    "Hilo": [
+      "spawner_arana",
+      "mob_general"
+    ],
+    "Huesos": [
+      "spawner_esqueleto",
+      "mob_general",
+      "wither_skeleton"
+    ],
+    "Huevos": [
+      "animales"
+    ],
+    "Kelp": [
+      "kelp"
+    ],
+    "Ladrillos": [
+      "barro_arcilla"
+    ],
+    "Lana": [
+      "animales",
+      "lana_auto"
+    ],
+    "Lava": [
+      "agua_lava"
+    ],
+    "Lava (combustible)": [
+      "dripstone_lava"
+    ],
+    "Libros encantados (Mending)": [
+      "trading_hall"
+    ],
+    "Lingotes": [
+      "super_horno"
+    ],
+    "Lágrimas de ghast": [
+      "ghast"
+    ],
+    "Madera": [
+      "inicio"
+    ],
+    "Madera de álamo": [
+      "alamo_hongo"
+    ],
+    "Manzanas": [
+      "arbol_manual",
+      "arbol_tnt"
+    ],
+    "Melón": [
+      "melon_calabaza"
+    ],
+    "Membrana de phantom": [
+      "phantom"
+    ],
+    "Miel": [
+      "miel"
+    ],
+    "Minerales": [
+      "tunnel_bore"
+    ],
+    "Musgo": [
+      "musgo"
+    ],
+    "Name tag": [
+      "name_tag"
+    ],
+    "Nieve": [
+      "nieve"
+    ],
+    "Obsidiana llorosa": [
+      "piglin_barter"
+    ],
+    "Ojo de araña": [
+      "spawner_arana"
+    ],
+    "Ominous bottle": [
+      "botella_ominosa"
+    ],
+    "Oro": [
+      "acceso_nether"
+    ],
+    "Palos": [
+      "bambu",
+      "arbol_manual",
+      "bruja",
+      "arbol_tnt"
+    ],
+    "Pan": [
+      "cultivos_aldeano"
+    ],
+    "Panal": [
+      "miel"
+    ],
+    "Papa": [
+      "cultivos",
+      "cultivos_aldeano"
+    ],
+    "Papel": [
+      "cana"
+    ],
+    "Pepino de mar": [
+      "coral"
+    ],
+    "Pepitas de oro": [
+      "oro_nether",
+      "oro_portal"
+    ],
+    "Perlas de ender": [
+      "trading_hall",
+      "piglin_barter",
+      "enderman"
+    ],
+    "Perímetros": [
+      "tunnel_bore"
+    ],
+    "Pescado": [
+      "pesca",
+      "guardianes"
+    ],
+    "Piedra": [
+      "inicio",
+      "generador_cobble",
+      "tunnel_bore"
+    ],
+    "Piedra lisa": [
+      "super_horno"
+    ],
+    "Pistones": [
+      "redstone_basica"
+    ],
+    "Pitcher pod": [
+      "sniffer"
+    ],
+    "Plumas": [
+      "animales",
+      "pollo_auto"
+    ],
+    "Pociones": [
+      "pociones"
+    ],
+    "Pociones de resistencia al fuego": [
+      "piglin_barter"
+    ],
+    "Poción/flechas de congelación": [
+      "frostbite"
+    ],
+    "Pollo cocido": [
+      "pollo_auto"
+    ],
+    "Polvo de concreto": [
+      "duper_gravedad"
+    ],
+    "Precios reducidos": [
+      "descuentos_zombie"
+    ],
+    "Prisa II": [
+      "beacon"
+    ],
+    "Prismarina": [
+      "guardianes"
+    ],
+    "Pólvora": [
+      "mob_general",
+      "creeper",
+      "bruja",
+      "ghast",
+      "raid"
+    ],
+    "Redstone": [
+      "bruja",
+      "raid"
+    ],
+    "Remolacha": [
+      "cultivos",
+      "cultivos_aldeano"
+    ],
+    "Repetidores": [
+      "redstone_basica"
+    ],
+    "Resina": [
+      "resina"
+    ],
+    "Respiración y minado bajo el agua": [
+      "conduit"
+    ],
+    "Rieles (todos los tipos)": [
+      "duper_rieles"
+    ],
+    "Rosa del Wither": [
+      "wither_rose"
+    ],
+    "Sculk": [
+      "sculk"
+    ],
+    "Scute de armadillo": [
+      "armadillo"
+    ],
+    "Scute de tortuga": [
+      "tortuga"
+    ],
+    "Semillas": [
+      "inicio",
+      "cultivos"
+    ],
+    "Semillas de torchflower": [
+      "sniffer"
+    ],
+    "Shelf mushroom": [
+      "alamo_hongo"
+    ],
+    "Shroomlight": [
+      "hongos_nether"
+    ],
+    "Shulker box": [
+      "shulker_box"
+    ],
+    "Sulfur spikes": [
+      "azufre"
+    ],
+    "TNT encendida (no ítems)": [
+      "duper_tnt"
+    ],
+    "Tallos": [
+      "hongos_nether"
+    ],
+    "Terracota": [
+      "barro_arcilla"
+    ],
+    "Tijeras": [
+      "hierro_inicial"
+    ],
+    "Tinta": [
+      "calamares"
+    ],
+    "Tinta brillante": [
+      "calamares"
+    ],
+    "Tinte verde": [
+      "cactus"
+    ],
+    "Tolva": [
+      "hierro_inicial"
+    ],
+    "Tolvas": [
+      "redstone_basica"
+    ],
+    "Tridente (raro, spawn natural)": [
+      "drowned"
+    ],
+    "Trigo": [
+      "cultivos",
+      "cultivos_aldeano"
+    ],
+    "Troncos": [
+      "arbol_manual",
+      "arbol_tnt"
+    ],
+    "Tótems": [
+      "raid"
+    ],
+    "Vara de blaze": [
+      "acceso_nether"
+    ],
+    "Varas de blaze": [
+      "blaze"
+    ],
+    "Verruga del Nether": [
+      "verruga"
+    ],
+    "Vidrio": [
+      "duper_gravedad",
+      "super_horno"
+    ],
+    "XP": [
+      "spawner_zombie",
+      "spawner_esqueleto",
+      "spawner_arana",
+      "guardianes",
+      "blaze",
+      "oro_nether",
+      "acceso_end",
+      "enderman"
+    ],
+    "XP (en horno)": [
+      "cactus"
+    ],
+    "XP almacenada": [
+      "sculk"
+    ],
+    "Zanahoria": [
+      "cultivos",
+      "cultivos_aldeano"
+    ]
+  }
+}
